@@ -77,10 +77,10 @@ packages:
     dependency: "direct dev"
     description:
       name: tinyeval
-      sha256: "0ddaff62d5f9e8a1d77546c630f47e09c4ccde188daef7ff39b8ba5ea25377a4"
+      sha256: eb2d5c733cd7a465f304ee7e96aef1f719fa348c316dc45e48d1c2e93dd40c90
       url: "https://pub.dev"
     source: hosted
-    version: "0.11.0"
+    version: "0.13.0"
   typed_data:
     dependency: transitive
     description:
